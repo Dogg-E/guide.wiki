@@ -11,10 +11,6 @@
 
 # DOGGE API DOC
 
-### IP_ADDR : 143.198.78.125
-
-### DEV PORT : 8080
-
 ## `POST` IP_ADDR:PORT/`register`
 
 Pour l'inscription d'un nouveau utilsateur
