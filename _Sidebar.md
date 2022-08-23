@@ -3,4 +3,4 @@
 - [Home][home]
 
 ### Development
-- [Dev Environment Installation](https://github.com/eolementhe/eolementhe/wiki/Dev-Environment-Installation)
+- [Git and GitHub flow](https://github.com/Dogg-E/guide/wiki/Git-and-Github-flow)
