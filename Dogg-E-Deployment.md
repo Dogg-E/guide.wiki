@@ -12,7 +12,7 @@
 ❗❗❗ _In the release-notes don't list the dev's related changes_ and write customer grade text
 
 ```sh
-  ./releaseComponent.sh Dogg-E 7.x.x
+  ./releaseComponent.sh Dogg-E 1.x.x
 ```
 - Create a PR for this branch (this will automatically start the [CI build])
 
