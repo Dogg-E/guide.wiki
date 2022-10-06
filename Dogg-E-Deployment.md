@@ -2,7 +2,7 @@
 
 - Locally go to **/src** repository and execute the `releaseComponent.sh` script
 
-  - It will automatically **checkout **the dev branch , **pull **it and create the **new release branch**
+  - It will automatically **checkout the dev branch , pull it and create** the **new release branch**
 
   - It will ask you to update release files:<br>
 &nbsp;&nbsp;**package.json**<br>
