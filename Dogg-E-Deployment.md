@@ -19,4 +19,4 @@
 
 - Request approval then Squash it
 
-- When PR is approved, merged and [CI build](https://github.com/eolementhe/src/actions) is completed you can follow next deployment step
+- When PR is approved, merged and is completed you can follow next deployment step
