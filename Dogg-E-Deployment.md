@@ -7,7 +7,7 @@
   - It will ask you to update release files:<br>
 &nbsp;&nbsp;**package.json**<br>
 
-  - It will also automatically  **commit **and **push **the changes then **delete **the local branch
+  - It will also automatically **commit and push the changes then delete the local** branch
 
 ❗❗❗ _In the release-notes don't list the dev's related changes_ and write customer grade text
 
