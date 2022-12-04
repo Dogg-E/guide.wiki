@@ -1,5 +1,3 @@
-## API
-
 **In Dogg-E we use external APIs:**
 - GitHub
 - MailChimp
