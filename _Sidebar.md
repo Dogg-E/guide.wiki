@@ -6,7 +6,7 @@
 
 ### API
 - [Dogg-E API](https://github.com/Dogg-E/guide/wiki/Dogg-E-API)
--[API EXTERNE](https://github.com/Dogg-E/guide/wiki/API-externe)
+* [API EXTERNE](https://github.com/Dogg-E/guide/wiki/API-externe)
 
 ### Deployment
 - [Dogg-E deployment](https://github.com/Dogg-E/guide/wiki/Dogg-E-Deployment)
