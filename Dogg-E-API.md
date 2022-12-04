@@ -1514,3 +1514,37 @@ Valeur de retour :
 
 -200 -> si le bug est bien répertorier 
 -400 -> si les options requises son mauvaises ou l'utilisateur n'est pas connecté
+
+## `POST` IP_ADDR:PORT/`StoreMeasurementData`
+
+On va venir récupérer des données sur l'utilisation de l'application les utilisateurs
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+| tracjTime        | `'{object}'` |
+
+
+Valeur de retour :
+
+-200 -> si on a bien récupérer les données 
+-400 -> si les options requises son mauvaises
+
+
+## `POST` IP_ADDR:PORT/`create-checkout-session`
+
+L'utilisateur pourra payer la version premium de Dogg-E
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+| userEmail        | `'dev@dogge.fr'`|
+| number           | `'12345678'`   |
+| exp_month        | `'12'`         |
+| exp_year         | `'23'`         |
+| cvc              | `'067'`        |
+
+
+Valeur de retour :
+
+-200 -> si le payement a réussi
+-400 -> si les options requises son mauvaises ou le payement n'est pas passé
