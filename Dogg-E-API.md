@@ -1124,7 +1124,7 @@ Valeur de retour :
 
 ## `GET` IP_ADDR:PORT/`GetStatusNotifications`
 
-L'utilisateur récupère son status pour les notification
+L'utilisateur récupère son statut pour les notification
 
 | Options requises | Exemple        |
 | ---------------- | -------------- |
@@ -1132,7 +1132,7 @@ L'utilisateur récupère son status pour les notification
 
 Valeur de retour :
 
--200 -> si l'utilisateur a bien récupéré son status de notification
+-200 -> si l'utilisateur a bien récupéré son statut de notification
 -400 -> si les options requises son mauvaises
 
 ## `POST` IP_ADDR:PORT/`UnBlockUser`
@@ -1243,7 +1243,7 @@ Valeur de retour :
 
 ## `POST` IP_ADDR:PORT/`ChangeStateNotif`
 
-L'utilisateur peut changer son status de notification
+L'utilisateur peut changer son statut de notification
 
 | Options requises | Exemple        |
 | ---------------- | -------------- |
@@ -1265,20 +1265,7 @@ L'utilisateur peut activer/désactiver la notification quand un ami publie un po
 
 Valeur de retour :
 
--200 -> si le status de notification a été changé pour son ami
--400 -> si les options requises son mauvaises
-
-## `GET` IP_ADDR:PORT/`ChangeStateNotifPostFriend`
-
-L'utilisateur récupère tous ses notifications
-
-| Options requises | Exemple        |
-| ---------------- | -------------- |
-| username         | `'DevOlivier'` |
-
-Valeur de retour :
-
--200 -> si l'utilisateur recupère ses notifications
+-200 -> si le statut de notification a été changé pour son ami
 -400 -> si les options requises son mauvaises
 
 ## `GET` IP_ADDR:PORT/`GetStatusNotificationContact`
@@ -1345,3 +1332,185 @@ Valeur de retour :
 
 -200 -> si la position est bien rajoutée
 -400 -> si les options requises son mauvaises 
+
+## `DELETE` IP_ADDR:PORT/`removeGeolocalisation`
+
+L'utilisateur supprime sa position
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+
+Valeur de retour :
+
+-200 -> si la position est bien supprimée
+-400 -> si les options requises son mauvaises ou l'utilisateur n'a pas d'adresse renseigné
+
+## `GET` IP_ADDR:PORT/`getNotifications`
+
+L'utilisateur récupère tous ses notifications
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+
+Valeur de retour :
+
+-200 -> si les notifications sont bien renvoyées à l'utilisateur 
+-400 -> si les options requises son mauvaises ou l'utilisateur n'a pas de notification
+
+## `GET` IP_ADDR:PORT/`GetLostDogsNearUserLocation`
+
+L'utilisateur reçoit la positon de chien perdu proche de lui
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+
+Valeur de retour :
+
+-200 -> si il la requête fonctionne et renvoie un chien proche perdu proche de l'utilisateur
+-400 -> si les options requises son mauvaises 
+
+## `POST` IP_ADDR:PORT/`LikeUnLikeComment`
+
+L'utilisateur like/unlike un commentaire
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+| commentDoc       | `'0987654435'` |
+| commentId        | `'1324509876'` |
+
+Valeur de retour :
+
+-200 -> si il la requête fonctionne le commentaire sera like/unlike
+-400 -> si les options requises son mauvaises ou l'utilisateur n'est pas connecté 
+
+## `POST` IP_ADDR:PORT/`CreateGroupeMessage`
+
+L'utilisateur pourra créer des groupe de conversation
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| groupUsers       | `'DevOlivier, DevAlex, DevGuillaume'` |
+| groupName        | `'Fan de royal bourbon'` |
+| groupCreator     | `'DevOlivier'` |
+| creationDate     | `'24/12/2022'` |
+
+
+Valeur de retour :
+
+-200 -> si le groupe de message est bien créer
+-400 -> si les options requises son mauvaises
+
+## `POST` IP_ADDR:PORT/`CreateGroupeMessage`
+
+L'utilisateur pourra créer des groupe de conversation
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| groupUsers       | `'DevOlivier, DevAlex, DevGuillaume'` |
+| groupName        | `'Fan de royal bourbon'` |
+| groupCreator     | `'DevOlivier'` |
+| creationDate     | `'24/12/2022'` |
+
+
+Valeur de retour :
+
+-200 -> si le groupe de message est bien créer
+-400 -> si les options requises son mauvaises
+
+## `DELETE` IP_ADDR:PORT/`DeleteGroupeMessage`
+
+L'utilisateur pourra supprimer ses groupe de conversation
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+| groupId          | `'1234567890'` |
+
+
+Valeur de retour :
+
+-200 -> si le groupe de message est bien supprimé
+-400 -> si les options requises son mauvaises 
+
+## `POST` IP_ADDR:PORT/`writeMessageGroupe`
+
+L'utilisateur pourra envoyer des message dans le groupe de conversation
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| sender           | `'DevOlivier'` |
+| groupId          | `'1234567890'` |
+| message          | `'hello world'`|
+| avatar           | `''`           |
+| hour             | `'12:33'`      |
+
+
+Valeur de retour :
+
+-200 -> si le groupe de message est bien envoyé
+-400 -> si les options requises son mauvaises 
+
+## `GET` IP_ADDR:PORT/`GetListMessageGroup`
+
+L'utilisateur pourra recevoir des message dans le groupe de conversation
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+
+
+Valeur de retour :
+
+-200 -> si le groupe de message est bien récupéré
+-400 -> si les options requises son mauvaises 
+
+## `POST` IP_ADDR:PORT/`createReturnForm`
+
+L'utilisateur pourra donner son avis de Dogg-E depuis l'application
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+| answers          | `'{object}'`   |
+
+
+Valeur de retour :
+
+-200 -> si le le formulaire est bien envoyé
+-400 -> si les options requises son mauvaises 
+
+## `GET` IP_ADDR:PORT/`getQuestionsForm`
+
+L'utilisateur pourra récupérer le questionnaire depuis l'application
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+
+
+Valeur de retour :
+
+-200 -> si le le formulaire est bien récupéré
+-400 -> si les options requises son mauvaises 
+
+## `POST` IP_ADDR:PORT/`ReportBugs`
+
+L'utilisateur pourra reporter un bug rencontré dans l'application
+
+| Options requises | Exemple        |
+| ---------------- | -------------- |
+| username         | `'DevOlivier'` |
+| BugsParts        | `'Communauté'` |
+| BugsDescription  | `'On voit pas les photos'` |
+| BugsRecurrence   | `'Souvent'` |
+| PhoneBrand       | `'Galaxy S22'` |
+
+
+Valeur de retour :
+
+-200 -> si le bug est bien répertorier 
+-400 -> si les options requises son mauvaises ou l'utilisateur n'est pas connecté
